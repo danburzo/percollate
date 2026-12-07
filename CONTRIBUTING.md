@@ -4,11 +4,11 @@ Contributions to this repository are welcome.
 
 I appreciate feedback of any kind via [GitHub issues](https://github.com/danburzo/percollate/issues):
 
--   bug reports
--   feature suggestions
--   examples of web pages where `percollate` could do a better job
+- bug reports
+- feature suggestions
+- examples of web pages where `percollate` could do a better job
 
-You can contribute to the code via [pull requests](https://github.com/danburzo/percollate/pulls). For small, straightforward fixes, you can create a PR directly. For more sophisticated changes, please open an issue beforehand to make sure we're on the same page.
+Pull requests for this project are limited to repository collaborators.
 
 ## Common tasks
 
@@ -45,11 +45,11 @@ npx epubcheck ./book.epub
 
 ## Debug the temporary HTML
 
-If the generated PDF doesn't look like you'd expect, use the `--debug` flag  to save to the disk the temporary HTML file that `percollate` generates. Open the HTML in your browser to inspect the markup and styles.
+If the generated PDF doesn't look like you'd expect, use the `--debug` flag to save to the disk the temporary HTML file that `percollate` generates. Open the HTML in your browser to inspect the markup and styles.
 
 ## Run the code checks
 
 Code is formatted automatically by [Prettier](https://prettier.io) on each commit. Additionally:
 
-* `npm run lint` runs eslint on the codebase to enforce more aspects of coding style;
-* `npm run test` runs the automated tests to ensure things work as expected.
+- `npm run lint` runs eslint on the codebase to enforce more aspects of coding style;
+- `npm run test` runs the automated tests to ensure things work as expected.
